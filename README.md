@@ -9,7 +9,9 @@ the app's download for each system, the headsets and where to ask. One static pa
 
 - **The release.** The page offers the newest stable release of overpressure/overpressure; while there is none, the
   newest beta, and it says so. Each system's button links to that release's file on GitHub, so the site itself
-  stays a few hundred kilobytes.
+  stays a few hundred kilobytes. Linux's tile also points to the apt and dnf repositories on
+  [packages.overpressure.org](https://packages.overpressure.org); the documentation links lead to
+  [docs.overpressure.org](https://docs.overpressure.org).
 - **The headsets.** [headsets.json](headsets.json) lists them in the page's order, each with what runs on it. A
   headset whose repository has a release *installs*; one without is *in development*.
 - **Your computer first.** [page/download.js](page/download.js) puts the download for the visitor's system
