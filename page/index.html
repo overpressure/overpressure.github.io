@@ -1,0 +1,176 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Unlicense -->
+<!-- The template of overpressure.org: landing/build.py fills in each placeholder, a dollar sign before a name
+     (a literal dollar sign is doubled). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>overpressure</title>
+  <meta name="description" content="SteamOS on standalone VR headsets: Linux and a SteamOS-compatible system on Valve's Steam Frame kernel, with your Steam library. Free, in the public domain.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="assets/overpressure-small.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/app-192.png">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://overpressure.org/">
+  <meta property="og:title" content="overpressure">
+  <meta property="og:description" content="SteamOS on standalone VR headsets, on Valve's Steam Frame kernel.">
+  <meta property="og:image" content="https://overpressure.org/assets/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="download.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="./" aria-label="overpressure, home">
+        <img src="assets/overpressure-small.svg" alt="" width="26" height="26">
+        <span>overpressure</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#headsets">Headsets</a>
+        <a href="$docs">Docs</a>
+        <a href="https://matrix.to/#/#overpressure:matrix.org">Chat</a>
+        <a class="icon-link" href="https://github.com/overpressure" aria-label="GitHub">
+          <svg class="i" aria-hidden="true"><use href="assets/icons.svg#code"/></svg><span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="pitch">
+        $release_badge
+        <h1>SteamOS on your standalone VR headset</h1>
+        <p class="lead">Valve's Steam Frame kernel and VR session on the headset you already own.</p>
+        <div class="actions">
+          <a class="button primary" id="get" href="#download">
+            <svg class="i" aria-hidden="true"><use href="assets/icons.svg#download"/></svg>
+            <span>Download the app</span>
+          </a>
+          <a class="button" href="https://github.com/overpressure/overpressure">
+            <svg class="i" aria-hidden="true"><use href="assets/icons.svg#code"/></svg>
+            <span>Source</span>
+          </a>
+        </div>
+        <ul class="systems-line" id="get-for" aria-label="Systems">
+          <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#windows"/></svg>Windows</li>
+          <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#command"/></svg>macOS</li>
+          <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#terminal"/></svg>Linux</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <div class="window">
+          <div class="chrome"><span></span><span></span><span></span></div>
+          <picture>
+            <source media="(prefers-color-scheme: light)" srcset="assets/app-install-light.jpg">
+            <img src="assets/app-install-dark.jpg" width="1376" height="960" alt="The overpressure app installing a PICO 4: four stages, the third, Prepare your headset, at 57 percent">
+          </picture>
+        </div>
+        <figcaption>The app, installing a PICO 4.</figcaption>
+      </figure>
+    </section>
+
+    <section class="block" aria-labelledby="runs">
+      <h2 id="runs">What you get</h2>
+      <ul class="tiles">
+        <li><div class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#vr"/></svg></div>
+          <h3>SteamVR</h3><p>In gamescope, as on the Steam Frame</p></li>
+        <li><div class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#gamepad"/></svg></div>
+          <h3>Your Steam library</h3><p>Linux, Proton and FEX</p></li>
+        <li><div class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg></div>
+          <h3>Android games</h3><p>Through Valve's Lepton</p></li>
+        <li><div class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#cast"/></svg></div>
+          <h3>Steam Link</h3><p>PC games, streamed</p></li>
+        <li><div class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#target"/></svg></div>
+          <h3>The headset's own drivers</h3><p>Lenses, cameras, controllers</p></li>
+        <li><div class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#restore"/></svg></div>
+          <h3>The way back</h3><p>Backup first, stock one click away</p></li>
+      </ul>
+    </section>
+
+    <section class="block" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">Three steps</h2>
+      <ol class="steps">
+        <li>
+          <span class="mark"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#download"/></svg></span>
+          <h3>Download the app</h3>
+          <p>It brings its own Python, nothing else installs.</p>
+        </li>
+        <li>
+          <span class="mark"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#plug"/></svg></span>
+          <h3>Plug in the headset</h3>
+          <p>A USB-C data cable. The app finds it.</p>
+        </li>
+        <li>
+          <span class="mark"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#shield"/></svg></span>
+          <h3>Install</h3>
+          <p>Backed up, built from public downloads, installed.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block" id="download" aria-labelledby="download-title">
+      <h2 id="download-title">Download</h2>
+      <div class="callout" role="note">
+        <svg class="i" aria-hidden="true"><use href="assets/icons.svg#alert"/></svg>
+        <p><b>A beta for owners who accept the risk.</b> It replaces the headset's system, erases its data and ends
+          its warranty. Keep the backup the installer makes.</p>
+      </div>
+      <ul class="systems">
+$downloads
+      </ul>
+      <p class="more">
+        <a href="$release_url">Release notes</a>
+        <a href="https://github.com/overpressure/overpressure/releases">All releases</a>
+        <a href="https://github.com/overpressure/overpressure#quick-start">Install guide</a>
+      </p>
+    </section>
+
+    <section class="block" id="headsets" aria-labelledby="headsets-title">
+      <h2 id="headsets-title">Headsets</h2>
+      <ul class="headsets">
+$headsets
+        <li class="headset add">
+          <a href="https://github.com/overpressure/overpressure/blob/main/docs/adding-a-headset.md">
+            <span class="plus"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></span>
+            <div class="who"><h3>Yours next?</h3><p class="detail">Adding a headset</p></div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" id="join" aria-labelledby="join-title">
+      <h2 id="join-title">Join in</h2>
+      <ul class="links">
+        <li><a href="https://matrix.to/#/#overpressure-help:matrix.org">
+          <span class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#help"/></svg></span>
+          <span><b>Help</b><small>Ask in the Help room</small></span>
+          <svg class="i go" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></a></li>
+        <li><a href="https://matrix.to/#/#overpressure:matrix.org">
+          <span class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#chat"/></svg></span>
+          <span><b>Chat</b><small>The Matrix space</small></span>
+          <svg class="i go" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></a></li>
+        <li><a href="https://github.com/overpressure/overpressure/blob/main/CONTRIBUTING.md">
+          <span class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#code"/></svg></span>
+          <span><b>Contribute</b><small>Code, tests, headsets</small></span>
+          <svg class="i go" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></a></li>
+        <li><a href="$docs">
+          <span class="glyph"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#book"/></svg></span>
+          <span><b>Docs</b><small>How it all works</small></span>
+          <svg class="i go" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="bar">
+      <p>Free and in the public domain (<a href="https://github.com/overpressure/overpressure/blob/main/LICENSE">Unlicense</a>).
+        Logo <a href="https://github.com/overpressure/brand">CC BY-SA 4.0</a>, Inter <a href="assets/fonts/OFL.txt">OFL</a>.</p>
+      <p>Not affiliated with Valve or any headset's maker. Product names are their owners' trademarks.</p>
+    </div>
+  </footer>
+</body>
+</html>

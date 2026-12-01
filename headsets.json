@@ -1,0 +1,18 @@
+[
+  {
+    "codename": "phoenix",
+    "name": "PICO 4",
+    "year": 2022,
+    "soc": "Snapdragon XR2",
+    "repository": "overpressure/phoenix",
+    "runs": ["90 and 72 Hz", "Head and controller tracking", "Room view", "Sound", "Wi-Fi", "Bluetooth", "Sleep", "Back to PICO OS"]
+  },
+  {
+    "codename": "hollywood",
+    "name": "Meta Quest 2",
+    "year": 2020,
+    "soc": "Snapdragon XR2",
+    "repository": "overpressure/hollywood",
+    "runs": []
+  }
+]
