@@ -39,8 +39,9 @@ HEADSETS = ROOT / "headsets.json"
 DATA = "site.json"
 API = "https://api.github.com"
 APP = "overpressure/overpressure"
-#: Where the documentation is, until docs.overpressure.org is up.
-DOCS = "https://github.com/overpressure/overpressure#readme"
+#: The documentation, and the package repositories for apt and dnf.
+DOCS = "https://docs.overpressure.org"
+PACKAGES = "https://packages.overpressure.org"
 FAILED = 1
 
 
@@ -79,7 +80,8 @@ SYSTEMS = (
         "terminal",
         "x86-64 AppImage",
         "overpressure-app-linux-x86_64.AppImage",
-        "Needs your distribution's Android udev rules.",
+        "Needs your distribution's Android udev rules. With apt or dnf: "
+        f'<a href="{PACKAGES}">packages.overpressure.org</a>.',
     ),
 )
 
