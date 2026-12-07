@@ -743,11 +743,11 @@ nav a:hover {
   height: 22px;
 }
 
-/* Join in: rows with an icon chip and a chevron. */
+/* Join in: rows with an icon chip and a chevron, all five on one row at full width. */
 
 .links {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
   gap: 0.75rem;
 }
 
